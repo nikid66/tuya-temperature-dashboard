@@ -7,6 +7,8 @@ setpoint as a dot, adjustment only with − and + buttons.
 Built because Alexa, Google Home and SmartThings do not show current
 temperatures for many Tuya thermostats.
 
+![Dashboard screenshot](screenshot.jpg)
+
 ## Features
 
 - Live current + setpoint temperature per room, two tiles per row
